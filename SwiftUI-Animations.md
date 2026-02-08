@@ -1,5 +1,3 @@
-# SwiftUI Animations
-
 A personal playground for exploring motion, interaction, and visual experiments built with SwiftUI.
 
 This repository focuses on small, focused animations testing ideas around physics, timing, and spatial design while keeping everything lightweight and real-time.
