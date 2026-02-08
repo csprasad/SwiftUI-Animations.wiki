@@ -1,5 +1,3 @@
-# Animation PR Guide
-
 Avoid long explanations. If it can be understood in 10 seconds it’s enough.
 
 ## Structure
